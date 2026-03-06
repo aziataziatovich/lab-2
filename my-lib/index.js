@@ -1,3 +1,5 @@
-import add from "./math.js";
+const math = require('./math');
 
-console.log(add(2, 3));
+module.exports = {
+    add: math.add
+};
